@@ -174,6 +174,7 @@ Substreams is a powerful blockchain indexing technology, developed for **The Gra
 
 > Tools related to Substreams
 
+- [OpenChainBench](https://openchainbench.com) - Continuous RPC and chain-coverage benchmarks across the 20+ chains that Substreams runs on. Useful for evaluating endpoint reliability before indexing. MIT licensed.
 - [Substreams Browser](https://substreams.vercel.app/) - Substreams Browser is a tool to help you explore the Substreams data.
 - [Substreams Registry](https://substreams.dev/) - Substreams registry contains a list of useful Substreams.
 
