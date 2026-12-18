@@ -1,0 +1,13 @@
+# Link checking for README.md. See https://lychee.cli.rs/
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+# 429: rate limited, the page exists.
+accept = ["200..=299", "429"]
+# These sites refuse automated requests, so a failure there says nothing about the link.
+exclude = [
+  '^https://x\.com/',
+  '^https://twitter\.com/',
+  '^https://([a-z0-9-]+\.)?medium\.com/',
+  '^https://app\.pinax\.network',
+]
