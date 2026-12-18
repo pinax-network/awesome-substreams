@@ -2,25 +2,27 @@
 
 Please note that this project is released with a [Contributor Code of Conduct](code-of-conduct.md). By participating in this project you agree to abide by its terms.
 
-## Adding an awesome list
+## What belongs on the list
 
-Please ensure your pull request adheres to the [list guidelines](pull_request_template.md).
+An entry is welcome when it is:
 
-## Adding something to an awesome list
+- **About Substreams or Firehose**, or directly useful to people building with them.
+- **Public**: anyone can open it without an account or a private invitation.
+- **Alive**: updated in the last 18 months, or a stable reference that doesn't need updates (a talk, an article, a finished tutorial).
+- **Not archived**, if it is a repository. Archived repositories are removed, or replaced by their successor.
 
-If you have something awesome to contribute to an awesome list, this is how you do it.
+## Adding something
 
-You'll need a [GitHub account](https://github.com/join)!
+1. Edit [`README.md`](README.md) on GitHub, or fork the repository.
+2. Add one line in the section that fits, in the form `- [Name](link) - Short description.`
+3. Open a pull request and fill in the [template](.github/pull_request_template.md).
 
-1. Access the awesome list's GitHub page. For example: https://github.com/pinax-network/awesome-substreams
-2. Click on the `README.md` file
-3. Now click on the edit icon.
-4. You can start editing the text of the file in the in-browser editor. Make sure you follow guidelines above. You can use [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown/).
-5. Say why you're proposing the changes, and then click on "Propose file change".
-6. Submit the [pull request](https://help.github.com/articles/using-pull-requests/)!
+Not sure where it fits, or don't want to open a pull request? Open an issue with the link and a sentence about it.
+
+## Reporting a dead link
+
+Open an issue with the link, or a pull request that fixes or removes it. Links are also checked automatically on every pull request.
 
 ## Updating your Pull Request
 
-Sometimes, a maintainer of an awesome list will ask you to edit your Pull Request before it is included. This is normally due to spelling errors or because your PR didn't match the awesome-* list guidelines.
-
-[Here](https://github.com/RichardLitt/knowledge/blob/master/github/amending-a-commit-guide.md) is a write up on how to change a Pull Request, and the different ways you can do that.
+Sometimes a maintainer will ask you to edit your pull request before it is included, usually for spelling or to match the format above. [Here](https://github.com/RichardLitt/knowledge/blob/master/github/amending-a-commit-guide.md) is a write-up on how to change a pull request.
