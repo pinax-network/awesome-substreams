@@ -1,0 +1,47 @@
+name: Suggest a resource
+description: Propose a link for the list.
+title: "Add: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Getting Started
+        - Tools
+        - Modules and Packages
+        - Sinks
+        - Endpoints
+        - Firehose
+        - SDKs
+        - Protobuf
+        - Data Products Built on Substreams
+        - AI Agent Skills
+        - Learning (articles, videos, tutorials)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line description
+      description: What it is and why it helps people building with Substreams.
+    validations:
+      required: true
+  - type: checkboxes
+    id: criteria
+    attributes:
+      label: Inclusion criteria
+      description: See [contributing.md](https://github.com/pinax-network/awesome-substreams/blob/main/contributing.md).
+      options:
+        - label: It is about Substreams or Firehose, or directly useful to people building with them.
+          required: true
+        - label: It is public, and (for a repository) not archived and updated in the last 18 months.
+          required: true
