@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Substreams documentation
+    url: https://docs.substreams.dev/
+    about: Questions about using Substreams belong with the Substreams documentation and community, not this list.
