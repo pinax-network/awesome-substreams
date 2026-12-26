@@ -118,7 +118,8 @@ Missing something, or found a dead link? See [contributing](contributing.md).
 
 ### JavaScript
 
-- [Substreams JS](https://github.com/pinax-network/substreams-js) - JavaScript Substreams consumer.
+- [Substreams JS](https://github.com/substreams-js/substreams-js) - TypeScript library for consuming Substreams in browsers, Node.js and other runtimes (`@substreams/core`).
+- [Substreams Node](https://github.com/substreams-js/substreams-node) - Event-based Substreams consumer for Node.js and browsers (`@substreams/node`).
 - [substreams-sink](https://github.com/pinax-network/substreams-sink) - JavaScript/TypeScript toolset for building sinks.
 
 ### Python
