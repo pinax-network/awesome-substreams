@@ -148,7 +148,7 @@ Missing something, or found a dead link? See [contributing](contributing.md).
 
 ## Data Products Built on Substreams
 
-- [Token API](https://thegraph.com/docs/en/token-api/quick-start/) - Token balances, transfers, holders, swaps and NFTs over REST, built on Substreams by Pinax.
+- [Pinax API](https://app.pinax.network/docs/api) - Formerly the Token API. Token balances, transfers, holders, swaps and NFTs over REST, built on Substreams by Pinax.
 - [Ethereum Blobs](https://github.com/pinax-network/eth-blobs) - Substreams, subgraph, sink and REST API for Ethereum blob data.
 
 ## AI Agent Skills
